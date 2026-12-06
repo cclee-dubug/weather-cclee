@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "checked_at": "2026-12-06T02:14:18Z",
+ "checked_at": "2026-12-06T03:44:15Z",
  "sources": {
   "jma": {
    "name": "日本氣象廳",
@@ -14,7 +14,8 @@
   },
   "jtwc": {
    "name": "美軍聯合颱風警報中心",
-   "status": "no_storm",
+   "status": "error",
+   "message": "wp9226: 警報文字解析失敗",
    "count": 0
   }
  },
@@ -249,5 +250,5 @@
    "checked_at": "2026-12-06T02:14:18Z"
   }
  },
- "updated_at": "2026-12-05T13:44:17Z"
+ "updated_at": "2026-12-06T03:44:15Z"
 }
